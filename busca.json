@@ -46,5 +46,71 @@
   "d": "Remédios, exames e especialistas organizados num plano só.",
   "u": "/coordenacao-do-cuidado/",
   "k": "coordenacao varios medicos especialistas idoso pais cuidador internacao alta muitos remedios"
+ },
+ {
+  "t": "Pressão alta (hipertensão)",
+  "d": "A pressão alta quase nunca dá sintoma, mas sobrecarrega o coração, o cérebro e os rins com os anos.",
+  "u": "/guia-de-saude/pressao-alta/",
+  "k": "hipertensao pressao alta has 14 por 9 cabeca nuca"
+ },
+ {
+  "t": "Diabetes",
+  "d": "Diabetes é açúcar alto no sangue por muito tempo.",
+  "u": "/guia-de-saude/diabetes/",
+  "k": "diabetes glicose acucar no sangue glicemia pre-diabetes hemoglobina glicada insulina"
+ },
+ {
+  "t": "Colesterol alto",
+  "d": "Colesterol alto não dói e não dá sintoma.",
+  "u": "/guia-de-saude/colesterol-alto/",
+  "k": "colesterol ldl hdl triglicerideos gordura no sangue dislipidemia estatina"
+ },
+ {
+  "t": "Obesidade",
+  "d": "Obesidade é uma doença crônica, não falta de força de vontade.",
+  "u": "/guia-de-saude/obesidade/",
+  "k": "obesidade sobrepeso peso imc gordura abdominal emagrecer caneta"
+ },
+ {
+  "t": "Hipotireoidismo",
+  "d": "É quando a tireoide trabalha devagar.",
+  "u": "/guia-de-saude/hipotireoidismo/",
+  "k": "tireoide hipotireoidismo tsh t4 levotiroxina cansaco frio inchaco"
+ },
+ {
+  "t": "Gastrite e refluxo",
+  "d": "Azia e queimação no estômago são muito comuns.",
+  "u": "/guia-de-saude/gastrite-e-refluxo/",
+  "k": "gastrite refluxo azia queimacao estomago drge dor no estomago omeprazol ma digestao"
+ },
+ {
+  "t": "Insônia",
+  "d": "Dormir mal de vez em quando é normal.",
+  "u": "/guia-de-saude/insonia/",
+  "k": "insonia sono dormir mal acordar de madrugada remedio para dormir"
+ },
+ {
+  "t": "Enxaqueca",
+  "d": "Enxaqueca não é uma dor de cabeça qualquer.",
+  "u": "/guia-de-saude/enxaqueca/",
+  "k": "enxaqueca dor de cabeca cefaleia latejante luz barulho aura"
+ },
+ {
+  "t": "Infecção urinária",
+  "d": "Ardência para urinar e vontade toda hora de ir ao banheiro são os sinais mais comuns.",
+  "u": "/guia-de-saude/infeccao-urinaria/",
+  "k": "infeccao urinaria cistite ardencia para urinar xixi bexiga itu pielonefrite"
+ },
+ {
+  "t": "Ansiedade",
+  "d": "Sentir ansiedade faz parte da vida.",
+  "u": "/guia-de-saude/ansiedade/",
+  "k": "ansiedade crise de ansiedade panico nervosismo preocupacao angustia coracao acelerado falta de ar tag saude mental"
+ },
+ {
+  "t": "Guia de saúde: todos os temas",
+  "d": "Doenças comuns explicadas de um jeito simples.",
+  "u": "/guia-de-saude/",
+  "k": "guia doencas doenca lista temas"
  }
 ]
