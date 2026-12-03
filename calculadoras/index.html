@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadoras de saúde: IMC e cintura | Dr. José Paraginski</title><meta name="description" content="Calcule seu IMC e veja o que a medida da sua cintura diz sobre o risco para o coração, com explicação simples. Ferramenta gratuita do Dr. José Paraginski.">
+<link rel="canonical" href="https://paraginski.com.br/calculadoras/">
+<meta property="og:title" content="Calculadoras de saúde: IMC e cintura"><meta property="og:description" content="Calcule seu IMC e veja o que a medida da sua cintura diz sobre a sua saúde."><meta property="og:url" content="https://paraginski.com.br/calculadoras/"><meta property="og:image" content="https://paraginski.com.br/jose-consultorio.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/conteudos/conteudos.css">
+<style>
+.calc{background:#fff;border:1px solid #E4DED4;border-radius:22px;padding:28px;margin-top:20px;max-width:760px}
+.calc h2{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0}
+.row label{flex:1 1 150px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#0B2947}
+.row input,.row select{font:inherit;font-size:18px;padding:12px 14px;border:1.5px solid #C9D3DE;border-radius:12px;background:#fff;color:#1C2733;min-height:48px}
+.row input:focus,.row select:focus{outline:none;border-color:#0B2947;box-shadow:0 0 0 4px rgba(11,41,71,.12)}
+.go{font:inherit;font-weight:700;font-size:16px;cursor:pointer;background:#0B2947;color:#F6F3EE;border:0;border-radius:999px;padding:14px 26px;min-height:48px}
+.res{margin-top:22px;display:none}.res.on{display:block;animation:up .5s ease}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.big{font-family:'Playfair Display',Georgia,serif;font-size:44px;color:#0B2947;line-height:1}
+.tag{display:inline-block;margin-left:12px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:700;vertical-align:middle}
+.scale{position:relative;height:14px;border-radius:999px;margin:22px 0 8px;background:linear-gradient(90deg,#9FB3C8 0 13%,#3F8F6B 13% 40%,#D9A441 40% 60%,#C8662F 60% 80%,#B3261E 80%)}
+.mark{position:absolute;top:-7px;width:4px;height:28px;background:#0B2947;border-radius:2px;transition:left .6s ease}
+.legend{display:flex;justify-content:space-between;font-size:12px;color:#5D6B7A}
+.msg{font-size:16px;line-height:1.65;color:#3D4A57;margin:16px 0 0}
+.note{font-size:13px;color:#5D6B7A;line-height:1.55;margin-top:14px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadoras de saúde: IMC e cintura","applicationCategory":"HealthApplication","inLanguage":"pt-BR","isAccessibleForFree":true,"author":{"@type":"Person","name":"Dr. José Guilherme Petry Paraginski"},"url":"https://paraginski.com.br/calculadoras/"}</script>
+</head><body>
+<header><div class="w hd"><a class="brand" href="/"><b>José Paraginski</b><span>Médico · CRM-RS 64165</span></a><nav class="nav" aria-label="Menu"><a href="/#cuidados">Cuidados</a><a href="/conteudos/">Conteúdos</a><a href="/#quem-sou-eu">Sobre mim</a><a href="/#onde-atendo">Onde atendo</a><a href="/#duvidas">Dúvidas</a></nav><a class="btn" href="https://wa.me/5555991139911?text=Ol%C3%A1%2C%20usei%20a%20calculadora%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta">Agendar pelo WhatsApp</a></div></header>
+<section class="hero"><div class="w"><div class="crumb"><a href="/">Início</a> / Calculadoras</div><span class="eyebrow">Ferramentas · Gratuito</span><h1>Calculadoras de saúde</h1><p class="lead">Dois números simples que dizem muito sobre a sua saúde. Calcule em segundos e entenda o resultado. Válido para adultos.</p></div></section>
+<main class="w">
+<div class="calc" id="imc"><h2>IMC: índice de massa corporal</h2>
+<div class="row"><label>Peso (kg)<input id="peso" type="number" inputmode="decimal" min="30" max="300" step="0.1" placeholder="Ex.: 82"></label><label>Altura (cm)<input id="alt" type="number" inputmode="decimal" min="120" max="220" placeholder="Ex.: 170"></label></div>
+<button class="go" type="button" id="bimc">Calcular IMC</button>
+<div class="res" id="rimc"><div><span class="big" id="vimc"></span><span class="tag" id="timc"></span></div>
+<div class="scale"><div class="mark" id="mimc"></div></div><div class="legend"><span>18,5</span><span>25</span><span>30</span><span>35</span><span>40</span></div>
+<p class="msg" id="msgimc"></p></div>
+<p class="note">O IMC é uma estimativa. Ele não diferencia músculo de gordura e não vale para gestantes, crianças e adolescentes.</p></div>
+
+<div class="calc" id="cintura"><h2>Cintura: gordura na barriga</h2>
+<p class="msg" style="margin-top:0">Meça com uma fita métrica na altura do umbigo, em pé, depois de soltar o ar, sem apertar a fita.</p>
+<div class="row"><label>Sexo<select id="sexo"><option value="m">Masculino</option><option value="f">Feminino</option></select></label><label>Cintura (cm)<input id="cint" type="number" inputmode="decimal" min="40" max="200" placeholder="Ex.: 96"></label></div>
+<button class="go" type="button" id="bcin">Ver resultado</button>
+<div class="res" id="rcin"><div><span class="big" id="vcin"></span><span class="tag" id="tcin"></span></div><p class="msg" id="msgcin"></p></div></div>
+
+<section style="margin-top:48px;max-width:760px"><span class="lab">Fontes</span><ul class="src" style="margin:0;padding-left:18px"><li><a href="https://www.msdmanuals.com/pt/casa/dist%C3%BArbios-nutricionais/obesidade-e-a-s%C3%ADndrome-metab%C3%B3lica/obesidade" rel="noopener">Obesidade, Manual MSD (versão para a família)</a></li><li><a href="https://revistapesquisa.fapesp.br/fique-de-olho-na-sua-cintura/" rel="noopener">Fique de olho na sua cintura, Revista Pesquisa FAPESP (consenso IAS e ICCR)</a></li></ul><p class="src" style="margin-top:12px">Ferramenta informativa. Não substitui a consulta médica. Os dados digitados não são enviados nem guardados. Revisado em dezembro de 2026.</p></section>
+<div class="cta"><div><h2>Quer entender o seu resultado?</h2><p>Na consulta eu olho o conjunto: exames, pressão, hábitos e história. Atendo em Santa Maria, em São Francisco de Assis e por teleconsulta.</p></div><a class="btn" href="https://wa.me/5555991139911?text=Ol%C3%A1%2C%20usei%20a%20calculadora%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta">Agendar pelo WhatsApp</a></div>
+<span class="lab">Leia também</span><div class="more"><a href="/conteudos/emagrecer-com-saude/">Emagrecer com saúde</a><a href="/guia-de-saude/obesidade/">Obesidade</a><a href="/guia-de-saude/diabetes/">Diabetes</a><a href="/emagrecimento/">Acompanhamento para emagrecer</a></div>
+</main>
+<footer><div class="w ft"><span>Dr. José Guilherme Petry Paraginski · Médico · CRM-RS 64165</span><span>@paraginski.j · (55) 99113-9911</span></div></footer>
+<a class="float" href="https://wa.me/5555991139911?text=Ol%C3%A1%2C%20usei%20a%20calculadora%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta" aria-label="Agendar pelo WhatsApp">Agendar</a>
+<script>
+(function(){
+function n(id){var v=document.getElementById(id).value.replace(',','.');return parseFloat(v)}
+function f(x,d){return x.toFixed(d).replace('.',',')}
+function tag(el,txt,bg){el.textContent=txt;el.style.background=bg;el.style.color='#fff'}
+document.getElementById('bimc').onclick=function(){var p=n('peso'),a=n('alt');var r=document.getElementById('rimc');if(!(p>=30&&p<=300&&a>=120&&a<=220)){r.classList.add('on');document.getElementById('vimc').textContent='';document.getElementById('timc').textContent='';document.getElementById('msgimc').textContent='Confira os valores: peso em quilos e altura em centímetros (ex.: 170).';return}
+var i=p/Math.pow(a/100,2),t,c,m;
+if(i<18.5){t='Abaixo do peso';c='#5D7A98';m='Seu IMC está abaixo do esperado. Vale investigar a causa numa consulta, principalmente se você perdeu peso sem querer.'}
+else if(i<25){t='Peso adequado';c='#3F8F6B';m='Seu IMC está na faixa considerada adequada. Continue cuidando da alimentação, do sono e da atividade física.'}
+else{var lo=p*0.05,hi=p*0.10;t=i<30?'Sobrepeso':(i<40?'Obesidade':'Obesidade grave');c=i<30?'#B07A1E':(i<40?'#C8662F':'#B3261E');m='Perder de 5% a 10% do peso já melhora pressão, glicose e colesterol. Para você, isso é de '+f(lo,1)+' a '+f(hi,1)+' kg. Não precisa chegar ao peso ideal para ter benefício.'+(i>=30?' Obesidade é uma doença crônica e tem tratamento: um acompanhamento médico ajuda a chegar lá com segurança.':'')}
+document.getElementById('vimc').textContent=f(i,1);tag(document.getElementById('timc'),t,c);document.getElementById('msgimc').textContent=m;
+var pos=Math.max(0,Math.min(1,(i-15)/(42-15)));document.getElementById('mimc').style.left='calc('+(pos*100)+'% - 2px)';r.classList.add('on')};
+document.getElementById('bcin').onclick=function(){var cm=n('cint'),s=document.getElementById('sexo').value,r=document.getElementById('rcin');if(!(cm>=40&&cm<=200)){r.classList.add('on');document.getElementById('vcin').textContent='';document.getElementById('tcin').textContent='';document.getElementById('msgcin').textContent='Confira a medida da cintura em centímetros.';return}
+var lim=s==='m'?94:80,t,c,m;
+if(cm<lim){t='Dentro do recomendado';c='#3F8F6B';m='Sua cintura está abaixo de '+lim+' cm, o limite recomendado. Ótimo sinal para o coração e o metabolismo.'}
+else{t='Acima do recomendado';c='#C8662F';m='Sua cintura está '+f(cm-lim,0)+' cm acima de '+lim+' cm, o limite recomendado. Gordura na barriga aumenta o risco de diabetes e de doenças do coração, mesmo em quem não está acima do peso. Vale conversar com o médico e fazer exames de rotina.'}
+document.getElementById('vcin').textContent=f(cm,0)+' cm';tag(document.getElementById('tcin'),t,c);document.getElementById('msgcin').textContent=m;r.classList.add('on')};
+})();
+</script>
+<script src="/site.js" defer></script>
+</body></html>
