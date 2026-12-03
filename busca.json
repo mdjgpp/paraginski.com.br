@@ -244,5 +244,35 @@
   "d": "Sinais de alerta: quando ligar 192, quando ir ao pronto-socorro e quando a unidade resolve.",
   "u": "/conteudos/quando-ir-ao-pronto-socorro/",
   "k": "emergencia pronto socorro upa samu 192 urgencia avc derrame infarto dor no peito falta de ar desmaio convulsao quando ir hospital"
+ },
+ {
+  "t": "Chimarrão quente e saúde",
+  "d": "O chimarrão faz parte da nossa vida e não precisa sair dela.",
+  "u": "/guia-de-saude/chimarrao-quente/",
+  "k": "chimarrao mate cuia agua quente cancer de esofago temperatura chaleira termica cafe cha"
+ },
+ {
+  "t": "Picada de cobra, aranha e escorpião",
+  "d": "No campo e no quintal, acidente com animal peçonhento acontece.",
+  "u": "/guia-de-saude/picada-de-cobra-e-aranha/",
+  "k": "picada de cobra jararaca cascavel coral aranha marrom armadeira escorpiao animal peconhento soro antiofidico"
+ },
+ {
+  "t": "Leptospirose",
+  "d": "A leptospirose vem da urina de rato e aparece depois de enchentes, chuva forte e limpeza de lama, galpão ou esgoto.",
+  "u": "/guia-de-saude/leptospirose/",
+  "k": "leptospirose rato urina enchente lama agua de chuva febre dor na panturrilha olho amarelo"
+ },
+ {
+  "t": "Mordida de animal e raiva",
+  "d": "Mordida, arranhão ou lambida em ferida de cachorro, gato, morcego ou animal de criação sempre merece atenção, por causa da raiva.",
+  "u": "/guia-de-saude/mordida-de-animal-e-raiva/",
+  "k": "mordida de cachorro gato arranhao morcego raiva vacina antirrabica soro animal mordeu"
+ },
+ {
+  "t": "Região atendida",
+  "d": "Presencial em Santa Maria e São Francisco de Assis, teleconsulta para toda a região.",
+  "u": "/regiao-atendida/",
+  "k": "medico regiao santa maria sao francisco de assis jaguari santiago sao vicente do sul cacequi manoel viana alegrete itaara silveira martins sao pedro do sul restinga seca sao sepe julio de castilhos interior cidade perto"
  }
 ]
