@@ -220,5 +220,23 @@
   "d": "Kit Meu Cuidado e sites para médicos.",
   "u": "/para-medicos/",
   "k": "medicos colegas site para medico kit"
+ },
+ {
+  "t": "Dengue",
+  "d": "No verão os casos de dengue sobem no Rio Grande do Sul.",
+  "u": "/guia-de-saude/dengue/",
+  "k": "dengue mosquito aedes febre manchas dor atras dos olhos plaquetas chikungunya zika"
+ },
+ {
+  "t": "Parar de fumar",
+  "d": "Parar de fumar é a decisão que mais protege o coração, o pulmão e a pele.",
+  "u": "/guia-de-saude/parar-de-fumar/",
+  "k": "parar de fumar cigarro tabagismo vape cigarro eletronico palheiro nicotina adesivo bupropiona"
+ },
+ {
+  "t": "Asma",
+  "d": "Asma é uma inflamação dos brônquios que deixa a respiração apertada de vez em quando.",
+  "u": "/guia-de-saude/asma/",
+  "k": "asma bronquite falta de ar chiado no peito bombinha aerossol espacador salbutamol corticoide inalatorio"
  }
 ]
