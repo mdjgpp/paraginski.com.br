@@ -117,7 +117,7 @@
   "t": "Calculadoras: IMC, cintura, pressão e metabolismo basal",
   "d": "Calcule seu IMC e veja o que a medida da cintura diz sobre a sua saúde.",
   "u": "/calculadoras/",
-  "k": "calculadora imc indice de massa corporal peso altura cintura barriga circunferencia abdominal calcular obesidade sobrepeso pressao arterial classificacao metabolismo basal tmb gasto calorico calorias kcal"
+  "k": "calculadora imc indice de massa corporal peso altura cintura barriga circunferencia abdominal calcular obesidade sobrepeso pressao arterial classificacao metabolismo basal tmb gasto calorico calorias kcal idade gestacional gravidez gestante semanas data provavel do parto dpp dum ultrassom"
  },
  {
   "t": "Médico em Santa Maria",
@@ -274,5 +274,11 @@
   "d": "Presencial em Santa Maria e São Francisco de Assis, teleconsulta para toda a região.",
   "u": "/regiao-atendida/",
   "k": "medico regiao santa maria sao francisco de assis jaguari santiago sao vicente do sul cacequi manoel viana alegrete itaara silveira martins sao pedro do sul restinga seca sao sepe julio de castilhos interior cidade perto"
+ },
+ {
+  "t": "Ambulatório de obesidade pelo SUS",
+  "d": "Como conseguir atendimento no ambulatório de sobrepeso e obesidade do Hospital Santo Antônio.",
+  "u": "/conteudos/ambulatorio-de-obesidade-sus/",
+  "k": "ambulatorio obesidade sus gratuito encaminhamento ubs gercon regulacao emagrecer hospital santo antonio sao francisco de assis bariatrica endocrinologista"
  }
 ]
