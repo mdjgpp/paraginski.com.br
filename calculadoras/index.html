@@ -17,9 +17,9 @@
 @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .big{font-family:'Playfair Display',Georgia,serif;font-size:44px;color:#0B2947;line-height:1}
 .tag{display:inline-block;margin-left:12px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:700;vertical-align:middle}
-.scale{position:relative;height:14px;border-radius:999px;margin:22px 0 8px;background:linear-gradient(90deg,#9FB3C8 0 13%,#3F8F6B 13% 40%,#D9A441 40% 60%,#C8662F 60% 80%,#B3261E 80%)}
+.scale{position:relative;height:14px;border-radius:999px;margin:22px 0 8px;background:linear-gradient(90deg,#9FB3C8 0 13%,#3F8F6B 13% 37%,#D9A441 37% 55.6%,#C8662F 55.6% 92.6%,#B3261E 92.6%)}
 .mark{position:absolute;top:-7px;width:4px;height:28px;background:#0B2947;border-radius:2px;transition:left .6s ease}
-.legend{display:flex;justify-content:space-between;font-size:12px;color:#5D6B7A}
+.legend{position:relative;height:16px;font-size:12px;color:#5D6B7A}.legend span{position:absolute;transform:translateX(-50%)}
 .msg{font-size:16px;line-height:1.65;color:#3D4A57;margin:16px 0 0}
 .note{font-size:13px;color:#5D6B7A;line-height:1.55;margin-top:14px}
 </style>
@@ -32,7 +32,7 @@
 <div class="row"><label>Peso (kg)<input id="peso" type="number" inputmode="decimal" min="30" max="300" step="0.1" placeholder="Ex.: 82"></label><label>Altura (cm)<input id="alt" type="number" inputmode="decimal" min="120" max="220" placeholder="Ex.: 170"></label></div>
 <button class="go" type="button" id="bimc">Calcular IMC</button>
 <div class="res" id="rimc"><div><span class="big" id="vimc"></span><span class="tag" id="timc"></span></div>
-<div class="scale"><div class="mark" id="mimc"></div></div><div class="legend"><span>18,5</span><span>25</span><span>30</span><span>35</span><span>40</span></div>
+<div class="scale"><div class="mark" id="mimc"></div></div><div class="legend"><span style="left:13%">18,5</span><span style="left:37%">25</span><span style="left:55.6%">30</span><span style="left:74.1%">35</span><span style="left:92.6%">40</span></div>
 <p class="msg" id="msgimc"></p></div>
 <p class="note">O IMC é uma estimativa. Ele não diferencia músculo de gordura e não vale para gestantes, crianças e adolescentes.</p></div>
 
