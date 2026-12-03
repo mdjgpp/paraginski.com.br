@@ -114,9 +114,39 @@
   "k": "guia doencas doenca lista temas"
  },
  {
-  "t": "Calculadoras de saúde: IMC e cintura",
+  "t": "Calculadoras: IMC, cintura, pressão e metabolismo basal",
   "d": "Calcule seu IMC e veja o que a medida da cintura diz sobre a sua saúde.",
   "u": "/calculadoras/",
-  "k": "calculadora imc indice de massa corporal peso altura cintura barriga circunferencia abdominal calcular obesidade sobrepeso"
+  "k": "calculadora imc indice de massa corporal peso altura cintura barriga circunferencia abdominal calcular obesidade sobrepeso pressao arterial classificacao metabolismo basal tmb gasto calorico calorias kcal"
+ },
+ {
+  "t": "Médico em Santa Maria",
+  "d": "Atendimento presencial no Centro de Santa Maria (RS).",
+  "u": "/medico-em-santa-maria/",
+  "k": "santa maria medico clinico geral consulta centro unos coworking endereco onde fica"
+ },
+ {
+  "t": "Médico em São Francisco de Assis",
+  "d": "Atendimento no Hospital Santo Antônio, particular e Cartão HSA.",
+  "u": "/medico-em-sao-francisco-de-assis/",
+  "k": "sao francisco de assis assis medico hospital santo antonio hsa cartao endereco"
+ },
+ {
+  "t": "Teleconsulta",
+  "d": "Consulta por vídeo, de qualquer cidade, com receita digital.",
+  "u": "/teleconsulta/",
+  "k": "teleconsulta online consulta por video telemedicina receita digital"
+ },
+ {
+  "t": "Registro da pressão para imprimir",
+  "d": "Folha para anotar as medidas de 7 dias.",
+  "u": "/conteudos/medir-pressao-em-casa/registro/",
+  "k": "registro pressao folha imprimir anotar medidas pdf"
+ },
+ {
+  "t": "Registro da glicemia para imprimir",
+  "d": "Folha para anotar a glicemia e levar na consulta.",
+  "u": "/guia-de-saude/diabetes/registro-glicemia/",
+  "k": "glicemia registro diabetes folha imprimir anotar glicose dextro"
  }
 ]
