@@ -148,5 +148,77 @@
   "d": "Folha para anotar a glicemia e levar na consulta.",
   "u": "/guia-de-saude/diabetes/registro-glicemia/",
   "k": "glicemia registro diabetes folha imprimir anotar glicose dextro"
+ },
+ {
+  "t": "Dor nas costas (lombalgia)",
+  "d": "Quase todo mundo vai ter dor nas costas em algum momento.",
+  "u": "/guia-de-saude/dor-nas-costas/",
+  "k": "dor nas costas lombar lombalgia coluna travou dor na lombar ciatico ciatica"
+ },
+ {
+  "t": "Depressão",
+  "d": "Depressão não é frescura nem falta de força de vontade.",
+  "u": "/guia-de-saude/depressao/",
+  "k": "depressao tristeza desanimo sem vontade choro saude mental antidepressivo"
+ },
+ {
+  "t": "Gripe e resfriado",
+  "d": "São infecções por vírus.",
+  "u": "/guia-de-saude/gripe-e-resfriado/",
+  "k": "gripe resfriado nariz entupido coriza tosse febre dor de garganta antibiotico virose"
+ },
+ {
+  "t": "Anemia",
+  "d": "Anemia é quando o sangue tem pouca hemoglobina para levar oxigênio.",
+  "u": "/guia-de-saude/anemia/",
+  "k": "anemia ferro ferritina cansaco palidez hemoglobina baixa sulfato ferroso"
+ },
+ {
+  "t": "Apneia do sono",
+  "d": "Ronco alto, pausas na respiração e sono demais durante o dia podem ser apneia do sono.",
+  "u": "/guia-de-saude/apneia-do-sono/",
+  "k": "apneia do sono ronco roncar para de respirar dormindo sonolencia cpap"
+ },
+ {
+  "t": "Saúde do produtor rural",
+  "d": "Quem trabalha no campo convive com sol, agrotóxicos e esforço físico todos os dias.",
+  "u": "/guia-de-saude/saude-do-produtor-rural/",
+  "k": "produtor rural agricultor lavoura campo agrotoxico veneno sol pele coluna trator agro"
+ },
+ {
+  "t": "Remédios de graça na Farmácia Popular",
+  "d": "Quem pode retirar, o que levar e quais doenças estão cobertas.",
+  "u": "/conteudos/farmacia-popular/",
+  "k": "farmacia popular remedio gratis de graca sus receita cpf losartana metformina insulina fralda geriatrica"
+ },
+ {
+  "t": "Meu Cuidado",
+  "d": "Documentos para o paciente organizar a própria saúde.",
+  "u": "/meu-cuidado/",
+  "k": "meu cuidado documentos paciente organizar saude"
+ },
+ {
+  "t": "Ficha de saúde para imprimir",
+  "d": "Doenças, remédios, alergias e exames em uma folha.",
+  "u": "/meu-cuidado/ficha-de-saude/",
+  "k": "ficha de saude historico doencas alergias remedios imprimir resumo"
+ },
+ {
+  "t": "Cartão de emergência",
+  "d": "Cartão de carteira com alergias, remédios e contato de emergência.",
+  "u": "/meu-cuidado/cartao-de-emergencia/",
+  "k": "cartao emergencia carteira alergia contato sangue tipo sanguineo"
+ },
+ {
+  "t": "Vídeos do Dr. José",
+  "d": "Vídeos curtos sobre saúde, do Instagram.",
+  "u": "/videos/",
+  "k": "videos instagram reels"
+ },
+ {
+  "t": "Para médicos",
+  "d": "Kit Meu Cuidado e sites para médicos.",
+  "u": "/para-medicos/",
+  "k": "medicos colegas site para medico kit"
  }
 ]
