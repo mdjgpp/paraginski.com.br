@@ -8,6 +8,9 @@
 <style>
 .calc{background:#fff;border:1px solid #E4DED4;border-radius:22px;padding:28px;margin-top:20px;max-width:760px}
 .calc h2{margin-top:0}
+.howto{margin:6px 0 4px;border:1px solid #E4DED4;border-radius:14px;padding:10px 16px;background:#FBF9F5}
+.howto summary{cursor:pointer;font-weight:700;color:#0B2947;font-size:15px}
+.howto ol{margin:10px 0 4px;padding-left:20px;font-size:15px;line-height:1.6;color:#3D4A57}
 .row{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0}
 .row label{flex:1 1 150px;display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#0B2947}
 .row input,.row select{font:inherit;font-size:18px;padding:12px 14px;border:1.5px solid #C9D3DE;border-radius:12px;background:#fff;color:#1C2733;min-height:48px}
@@ -30,6 +33,7 @@
 <section class="hero"><div class="w"><div class="crumb"><a href="/">Início</a> / Calculadoras</div><span class="eyebrow">Ferramentas · Gratuito</span><h1>Calculadora de IMC e outras calculadoras de saúde</h1><p class="lead">IMC, cintura, pressão, metabolismo basal e idade gestacional. Calcule em segundos e entenda o resultado em linguagem simples. Válido para adultos.</p><div class="more" style="margin-top:4px"><a href="#imc" style="border-color:#C9D3DE;color:#F6F3EE">IMC</a><a href="#cintura" style="border-color:#C9D3DE;color:#F6F3EE">Cintura</a><a href="#pressao" style="border-color:#C9D3DE;color:#F6F3EE">Pressão</a><a href="#metabolismo" style="border-color:#C9D3DE;color:#F6F3EE">Metabolismo basal</a><a href="#gestacao" style="border-color:#C9D3DE;color:#F6F3EE">Idade gestacional</a></div></div></section>
 <main class="w">
 <div class="calc" id="imc"><h2>IMC: índice de massa corporal</h2>
+<details class="howto" data-howto="imc"><summary>Como usar</summary><ol><li>Digite o seu peso em quilos, por exemplo 82,5.</li><li>Digite a altura em centímetros, por exemplo 170.</li><li>Toque em <b>Calcular</b>. Aparece o número, a faixa e a marca na barra colorida.</li><li>Dica: pese-se de manhã, com roupa leve, sempre na mesma balança.</li></ol></details>
 <div class="row"><label>Peso (kg)<input id="peso" type="number" inputmode="decimal" min="30" max="300" step="0.1" placeholder="Ex.: 82"></label><label>Altura (cm)<input id="alt" type="number" inputmode="decimal" min="120" max="220" placeholder="Ex.: 170"></label></div>
 <button class="go" type="button" id="bimc">Calcular IMC</button>
 <div class="res" id="rimc"><div><span class="big" id="vimc"></span><span class="tag" id="timc"></span></div>
@@ -38,18 +42,21 @@
 <p class="note">O IMC é uma estimativa. Ele não diferencia músculo de gordura e não vale para gestantes, crianças e adolescentes.</p></div>
 
 <div class="calc" id="cintura"><h2>Cintura: gordura na barriga</h2>
+<details class="howto" data-howto="cintura"><summary>Como usar</summary><ol><li>Fique em pé, com a barriga relaxada.</li><li>Passe a fita métrica na altura do umbigo, sem apertar, e leia depois de soltar o ar.</li><li>Escolha o sexo, digite a medida em centímetros e toque em <b>Calcular</b>.</li></ol></details>
 <p class="msg" style="margin-top:0">Meça com uma fita métrica na altura do umbigo, em pé, depois de soltar o ar, sem apertar a fita.</p>
 <div class="row"><label>Sexo<select id="sexo"><option value="m">Masculino</option><option value="f">Feminino</option></select></label><label>Cintura (cm)<input id="cint" type="number" inputmode="decimal" min="40" max="200" placeholder="Ex.: 96"></label></div>
 <button class="go" type="button" id="bcin">Ver resultado</button>
 <div class="res" id="rcin"><div><span class="big" id="vcin"></span><span class="tag" id="tcin"></span></div><p class="msg" id="msgcin"></p></div></div>
 
 <div class="calc" id="pressao"><h2>Pressão arterial: o que significa a sua medida</h2>
+<details class="howto" data-howto="pressao"><summary>Como usar</summary><ol><li>Sente por 5 minutos antes, com as costas apoiadas, pés no chão e o braço na altura do coração.</li><li>Digite a máxima (o número de cima do aparelho, por exemplo 130) e a mínima (o de baixo, por exemplo 80).</li><li>Toque em <b>Calcular</b>. O melhor é usar a média de duas medidas, com um minuto entre elas.</li></ol></details>
 <div class="row"><label>Máxima / sistólica (mmHg)<input id="pas" type="number" inputmode="numeric" min="60" max="260" placeholder="Ex.: 135"></label><label>Mínima / diastólica (mmHg)<input id="pad" type="number" inputmode="numeric" min="30" max="160" placeholder="Ex.: 85"></label></div>
 <button class="go" type="button" id="bpa">Ver classificação</button>
 <div class="res" id="rpa"><div><span class="big" id="vpa"></span><span class="tag" id="tpa"></span></div><p class="msg" id="msgpa"></p></div>
 <p class="note">Exemplo: "13 por 8" é 130 e 80. Uma medida isolada não dá diagnóstico: veja <a href="/conteudos/medir-pressao-em-casa/">como medir em casa</a> e use a <a href="/conteudos/medir-pressao-em-casa/registro/">folha de registro</a>.</p></div>
 
 <div class="calc" id="metabolismo"><h2>Metabolismo basal e gasto do dia</h2>
+<details class="howto" data-howto="metabolismo"><summary>Como usar</summary><ol><li>Escolha o sexo e digite idade, peso e altura.</li><li>Em <b>Rotina</b>, escolha a opção que mais parece com a sua semana.</li><li>Toque em <b>Calcular</b>. Aparece quanto o corpo gasta em repouso e a estimativa do dia inteiro.</li></ol></details>
 <p class="msg" style="margin-top:0">É a energia que o corpo gasta em repouso, só para funcionar. Somando a sua rotina, dá uma estimativa do gasto do dia.</p>
 <div class="row"><label>Sexo<select id="msexo"><option value="m">Masculino</option><option value="f">Feminino</option></select></label><label>Idade<input id="midade" type="number" inputmode="numeric" min="18" max="100" placeholder="Ex.: 40"></label></div>
 <div class="row"><label>Peso (kg)<input id="mpeso" type="number" inputmode="decimal" min="30" max="300" step="0.1" placeholder="Ex.: 82"></label><label>Altura (cm)<input id="malt" type="number" inputmode="decimal" min="120" max="220" placeholder="Ex.: 170"></label></div>
@@ -59,6 +66,7 @@
 <p class="note">Estimativa pela equação de Mifflin-St Jeor. O gasto real varia de pessoa para pessoa. Dietas muito restritas, sem acompanhamento, podem fazer mal e costumam não se manter.</p></div>
 
 <div class="calc" id="gestacao"><h2>Idade gestacional e data provável do parto</h2>
+<details class="howto" data-howto="gestacao"><summary>Como usar</summary><ol><li>Em <b>Calcular pela</b>, escolha a data da última menstruação ou o ultrassom.</li><li>Pela menstruação: coloque o primeiro dia da última menstruação. Pelo ultrassom: coloque a data do exame e as semanas e dias que estão no laudo, por exemplo 8 semanas e 3 dias.</li><li>Toque em <b>Calcular</b>. Aparecem as semanas de hoje, o trimestre e a data provável do parto.</li></ol></details>
 <p class="msg" style="margin-top:0">Descubra de quantas semanas está a gravidez e a data provável do parto. Use a data da última menstruação ou, se já fez, o primeiro ultrassom.</p>
 <div class="row"><label>Calcular pela<select id="gmodo"><option value="dum">Data da última menstruação</option><option value="usg">Ultrassom</option></select></label></div>
 <div class="row" id="gdum"><label>Primeiro dia da última menstruação<input id="gdata" type="date"></label></div>
