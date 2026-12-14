@@ -223,9 +223,15 @@
  },
  {
   "t": "Para médicos",
-  "d": "Kit Meu Cuidado e sites para médicos.",
+  "d": "Materiais de plantão, kit Meu Cuidado e sites para médicos.",
   "u": "/para-medicos/",
   "k": "medicos colegas site para medico kit"
+ },
+ {
+  "t": "Guia de transporte em UTI móvel",
+  "d": "Para médicos: doses, diluições e checklists de transporte.",
+  "u": "/para-medicos/guia-transporte-uti-movel/",
+  "k": "uti movel ambulancia transporte samu intubacao iot pcr diluicao bomba noradrenalina doses plantao medico"
  },
  {
   "t": "Dengue",
